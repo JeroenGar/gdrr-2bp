@@ -20,7 +20,7 @@ ctrlc = "3.5.2"
 colored = "3.1.1"
 svg = "0.18.0"
 horrorshow = "0.8.9"
-itertools = "0.15.0"
+itertools = "0.16.0"
 ordered-float = "5.5.0"
 mimalloc = { version = "0.1.52", optional = true }
 slotmap = "1.1.1"
