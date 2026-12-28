@@ -22,7 +22,7 @@ svg = "0.18.0"
 horrorshow = "0.8.9"
 itertools = "0.16.0"
 ordered-float = "5.5.0"
-mimalloc = { version = "0.1.52", optional = true }
+mimalloc = { version = "3.7.3", optional = true }
 slotmap = "1.1.1"
 
 [dev-dependencies]
